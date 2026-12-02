@@ -24,7 +24,7 @@
 
 ## 下载与安装
 
-从 [GitHub Release](https://github.com/MomentumWS/DeepSeek-WearOS/releases/tag/v0.1.0-preview) 下载与手表 ABI 对应的安装包。ARM64 对应 arm64-v8a，ARM32 对应 armeabi-v7a。可用 `adb shell getprop ro.product.cpu.abilist` 查看设备支持的 ABI。通过 ADB 安装或更新时使用 `adb install -r <APK 文件路径>`。安装前可用 `Get-FileHash -Algorithm SHA256 <APK 文件路径>` 与 Release 的 SHA256SUMS.txt 核对。
+从 [GitHub Release](https://github.com/MomentumWS/DeepSeek-WearOS/releases/tag/v0.1.1-preview) 下载与手表 ABI 对应的安装包。ARM64 对应 arm64-v8a，ARM32 对应 armeabi-v7a。可用 `adb shell getprop ro.product.cpu.abilist` 查看设备支持的 ABI。通过 ADB 安装或更新时使用 `adb install -r <APK 文件路径>`。安装前可用 `Get-FileHash -Algorithm SHA256 <APK 文件路径>` 与 Release 的 SHA256SUMS.txt 核对。
 
 ## 模拟器测试图
 
