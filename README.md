@@ -1,4 +1,4 @@
-# DeepSeek Wear OS
+# DeepSeek-WearOS
 
 > **非官方修改版。** 这是基于 DeepSeek Android 客户端制作的 Wear OS 圆屏适配项目，由独立维护者开发。DeepSeek 保留对原客户端、代码、资源和商标的相关权利。
 
@@ -10,6 +10,17 @@
 - **输入**：点击底部的“发消息…”或横向滑动进入输入页。Gboard 的完成键收起键盘并保留草稿，发送按钮单独提交。
 - **选项**：包含字号、历史对话、思考和搜索。字号范围为 10–14sp，默认 11sp。
 - **滚动**：列表中央的条目比两端更大。阅读时在竖向滑动结束后收起栏位，轻点正文恢复。
+
+## 下载与安装
+
+从 [GitHub Release](https://github.com/MomentumWS/DeepSeek-WearOS/releases/tag/v0.1.0-preview) 下载与手表 ABI 对应的安装包。ARM64 对应 arm64-v8a，ARM32 对应 armeabi-v7a。可用 `adb shell getprop ro.product.cpu.abilist` 查看设备支持的 ABI。通过 ADB 安装或更新时使用 `adb install -r <APK 文件路径>`。安装前可用 `Get-FileHash -Algorithm SHA256 <APK 文件路径>` 与 Release 的 SHA256SUMS.txt 核对。
+
+## 模拟器测试图
+
+| 聊天阅读 | 选项滚动 | 字号设置 |
+| --- | --- | --- |
+| ![两条消息与底部输入入口](screenshots/chat.png) | ![列表中央条目放大](screenshots/options-scroll.png) | ![圆屏字号列表](screenshots/font-preview.png) |
+| 最终测试构建的聊天布局。 | 较早构建中记录的滚动效果。 | 字号页标题调整前的预览。 |
 
 ## 测试
 
@@ -25,6 +36,6 @@
 
 ## 许可证和发布状态
 
-目前仓库公开项目说明。MIT 许可证适用于仓库中由项目维护者发布的原创材料。第三方客户端、代码、资源、商标及截图的权利归各自权利人。修改版安装包仍在本地，后续分发范围取决于权利人授权。[DeepSeek 用户协议](https://cdn.deepseek.com/policies/zh-CN/deepseek-terms-of-use.html)
+MIT 许可证适用于仓库中由项目维护者发布的原创材料。DeepSeek 保留原客户端、代码、资源和商标的相关权利。MIT 许可范围不涵盖 APK 内的第三方材料或截图中的第三方内容。[DeepSeek 用户协议](https://cdn.deepseek.com/policies/zh-CN/deepseek-terms-of-use.html)
 
-本地包使用 Android SDK 的 zipalign 与 apksigner，以项目的维护者证书签名。签名用于验证 APK 完整性与项目签名身份。[Android 应用签名文档](https://developer.android.com/studio/publish/app-signing)
+安装包使用 Android SDK 的 zipalign 与 apksigner，以项目维护者证书签名，两种 ABI 均通过 v2/v3 校验。证书 SHA-256 指纹为 `7935823bcec7dec721aab9b1bff1df1720e0762c09c8a5f49defa16cecdea3dd`。[Android 应用签名文档](https://developer.android.com/studio/publish/app-signing)
