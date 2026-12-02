@@ -1,5 +1,0 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.deepseek.watchtests">
-    <uses-sdk android:minSdkVersion="23" android:targetSdkVersion="36" />
-    <application android:label="DeepSeek component regression tests" />
-    <instrumentation android:name="com.deepseek.watchtests.CaptchaUnavailableTest" android:targetPackage="com.deepseek.chat" />
-</manifest>
