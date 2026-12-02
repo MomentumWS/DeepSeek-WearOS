@@ -26,3 +26,4 @@ local.properties
 *.key
 *password*.txt
 .env*
+*.log
