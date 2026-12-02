@@ -1,0 +1,1 @@
+<resources><style name="WatchRuntimeTheme" parent="android:style/Theme.Material.Light.NoActionBar"><item name="android:colorAccent">#456BFF</item><item name="android:windowLightStatusBar">true</item><item name="android:fontFamily">sans</item></style></resources>
