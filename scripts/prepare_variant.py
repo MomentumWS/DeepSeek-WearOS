@@ -1,8 +1,7 @@
 from pathlib import Path
 import re
 
-base = Path(__file__).resolve().parent
-decoded = base / 'decoded'
+decoded = Path('decoded')
 main = decoded / 'smali/com/deepseek/chat/MainActivity.smali'
 text = main.read_text(encoding='utf-8')
 needle = '    invoke-static {p0}, Lcom/deepseek/chat/watch/CircleSafeArea;->install(Landroid/app/Activity;)V'

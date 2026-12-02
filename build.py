@@ -81,10 +81,9 @@ def main():
         java = jdk / "java.exe"
         run(java, "-jar", apktool, "d", "-p", framework, "-o", decoded, apk)
         shutil.copytree(ROOT / "patch-src", stage / "patch-src")
-        run(sys.executable, ROOT / "patch_layout.py", cwd=stage)
-        run(sys.executable, ROOT / "repair_layout.py", cwd=stage)
-        shutil.copyfile(ROOT / "wearos-native/prepare_variant.py", stage / "prepare_variant.py")
-        run(sys.executable, stage / "prepare_variant.py", cwd=stage)
+        run(sys.executable, ROOT / "scripts/patch_layout.py", cwd=stage)
+        run(sys.executable, ROOT / "scripts/repair_layout.py", cwd=stage)
+        run(sys.executable, ROOT / "scripts/prepare_variant.py", cwd=stage)
 
         helper_sources = sorted((ROOT / "patch-src" / WATCH_CLASSES).glob("*.java"))
         helper_sources += sorted((ROOT / "wearos-native/patch-src" / WATCH_CLASSES).glob("*.java"))
